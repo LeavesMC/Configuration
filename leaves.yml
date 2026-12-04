@@ -16,6 +16,7 @@ settings:
       use-action: true
       modify-config: false
       manual-save-and-load: false
+      autosave-max-per-tick: ''
       cache-skin: false
       in-game:
         always-send-data: true
