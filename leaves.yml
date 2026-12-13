@@ -112,6 +112,7 @@ settings:
     remove:
       tick-guard-lambda: true
       damage-lambda: true
+    max-tracking-combat-entries: 10240
     optimized-dragon-respawn: false
     dont-send-useless-entity-packets: true
     enable-suffocation-optimization: true
